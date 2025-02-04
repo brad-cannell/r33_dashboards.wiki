@@ -20,7 +20,7 @@ To download the pilot data, complete the following steps after you have cloned t
 
 1. There will be a folder at the top level of your local repository called data/. Git and GitHub ignore it. This means that any files -- including data files -- you add to this folder will only exist on your local computer. They will not be synced with the public GitHub repository.
 
-2. Download the entire folder named data from the UTHealth [SharePoint Document Library folder](https://uthtmc.sharepoint.com/:f:/r/sites/SPHDETECT-RPC/Shared%20Documents/DETECT-RPC%20R61%20R33%202022/Study%20Operations/DETECT-RPC%20Tool%20Development/Pilot%20Test/data?csf=1&web=1&e=BdtNUc). This is the path to access it: Documents > DETECT-RPC R61 R33 2022 > Study Operations > DETECT-RPC Tool Development > Pilot Test > data.
+2. Download the entire folder named data from the UTHealth [SharePoint Document Library folder](https://uthtmc.sharepoint.com/:f:/r/sites/SPHDETECT-RPC/Shared%20Documents/DETECT-RPC%20R61%20R33%202022/Study%20Operations/DETECT-RPC%20Tool%20Development/Pilot%20Test/data?csf=1&web=1&e=BdtNUc). This is the path to access it: **Documents > DETECT-RPC R61 R33 2022 > Study Operations > DETECT-RPC Tool Development > Pilot Test > data**.
 
 3. Move the contents of that folder (not the folder itself) to the data folder you created in your local repository in step 1 above. You may have to unzip the folder first.
 
