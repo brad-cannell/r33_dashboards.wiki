@@ -54,7 +54,7 @@ We are tracking the click data for these links, which can be exported from the [
 
 [Top](#top)
 
-### APS Reports data
+### APS reports data
 
 We track APS reporting by our study clinicians through a REDCap survey, and this data can be exported from REDCap.
  
