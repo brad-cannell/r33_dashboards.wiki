@@ -1,5 +1,3 @@
-# DETECT-RPC Data
-
 The DETECT-RPC data should not be stored in this repository because it must be securely stored and transferred to protect participants' privacy. Files uploaded to GitHub are available to the public by default and are not considered secure. Therefore, the planned location for storing the DETECT-RPC data is in a UTHealth SharePoint Document Library. The following section contains an overview of the relevant data for this repository and how it can be accessed.
 
 # Overview of the relevant data and where it is stored
