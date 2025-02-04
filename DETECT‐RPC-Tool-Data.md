@@ -8,8 +8,6 @@ The relevant data for this repository include:
     - Link click data for reporting guidance and elder abuse type.
 2. APS reports data.
 
-The survey instruments for DETECT-RPC and APS reporting are on REDCap.
-
 [Top](#top)
 
 ### DETECT-RPC tool data
