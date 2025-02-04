@@ -26,6 +26,14 @@ In general, you won't be able to do much with the files in this repository witho
 
 - **data_management folder**
 
+    -   **mock_data_creation_and_analysis** - Contains files for generating and preparing mock data for the clinician, recruitment and scheduling and screening tool mock dashboards.
+
+        -   **01_mock_data_creation.qmd** - Code for generating mock data for the clinician, recruitment and scheduling and screening tool mock dashboards.
+        
+        -   **02_clinician_tracker_data_analysis.qmd** - Code for preparing the mock data for the clinician tracker mock dashboard.      
+
+        -   **03_recruiter_scheduling_data_calc.qmd** - Code for preparing the mock data for the recruitment and scheduling mock dashboard.    
+
     -   **data_01_aps_reports.qmd** - Cleans the APS reports dataset and creates an RDS file containing the cleaned data.
 
     -   **data_01_detect_tool_pilot_test.qmd** - Cleans the DETECT-RPC tool pilot test dataset and creates an RDS file containing the cleaned data.
