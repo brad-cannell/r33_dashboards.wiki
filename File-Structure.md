@@ -22,7 +22,7 @@ This page describes the organization of the files in the r33_dashboards reposito
 
 ## What do all the code files in this repository do?
 
-In general, you won't be able to do much with the files in this repository without the DETECT-RPC data. So, if you haven't already, you will need to [[download the DETECT data to your computer|DETECT-RPC Data]]. Below are descriptions for the purposes of each of the files in this repository:
+In general, you won't be able to do much with the files in this repository without the DETECT-RPC data. So, if you haven't already, you will need to [download the DETECT data to your computer](https://github.com/brad-cannell/r33_dashboards/wiki/DETECT%E2%80%90RPC-Data). Below are descriptions for the purposes of each of the files in this repository:
 - **data_management folder**
 
     -   **data_01_aps_reports.qmd** - Cleans the APS reports dataset and creates an RDS file containing the cleaned data.
