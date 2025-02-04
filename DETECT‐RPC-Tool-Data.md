@@ -5,7 +5,7 @@ The DETECT-RPC data should not be stored in this repository because it must be s
 The relevant data for this repository include:
 
 1. DETECT-RPC tool data (both from the pilot and actual study runs).
-      - Link click data for reporting guidance and elder abuse type.
+    - Link click data for reporting guidance and elder abuse type.
 2. APS reports data.
 
 The survey instruments for DETECT-RPC and APS reporting are on REDCap.
