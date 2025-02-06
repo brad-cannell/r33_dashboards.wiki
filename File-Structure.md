@@ -44,6 +44,8 @@ In general, you won't be able to do much with the files in this repository witho
 
     -   **add_shade_column.R** – This file contains a function that adds a new column called `shade` to a data frame, which is always in the first position. The value of `shade` will alternate between TRUE and FALSE according to the value of the `var` column. It will be used to add a background to the DataTable with every other variable shaded.
 
+    -   **add_shade_column_x_rows.R** – This file contains a function that adds a new column called `shade_col` to a data frame, which has already been ordered as desired in the final output. The new column is always in the first position, and it can be used to add a background to every other x number of rows in a DataTable. e.g., every other three rows or even every other 100 rows.
+
     -   **broad_check_message.R** - Function that generates a data file info message. 
 
     -   **color_alert.R** - Function that conditionally sets value box colors. 
