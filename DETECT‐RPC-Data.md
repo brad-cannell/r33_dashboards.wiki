@@ -12,7 +12,7 @@ The relevant data for this repository include:
 
 ### DETECT-RPC tool data
 
-A 2-week pilot run of the DETECT-RPC tool was conducted from 11/11/2024 to 11/25/2023 using REDcap. As we are currently in the study's planning phase, the actual study data has not yet been collected, but the pilot data can be accessed on Sharepoint.
+A 2-week pilot run of the DETECT-RPC tool was conducted from 11/11/2024 to 11/25/2024 using REDcap. As we are currently in the study's planning phase, the actual study data has not yet been collected, but the pilot data can be accessed on Sharepoint.
 
 Changes have been made to the survey instrument since the pilot study was conducted, so the pilot data in the REDcap may not be accurate. 
 
