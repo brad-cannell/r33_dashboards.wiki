@@ -12,7 +12,11 @@ This page describes the organization of the files in the r33_dashboards reposito
 
 -   **data**: This folder contains data files (e.g., CSV, Rds).
 
-- **data_management folder**
+    -   **aps_reports** - Contains raw and cleaned APS reports data.
+
+    -   **detect_tool_pilot** - Contains raw and cleaned DETECT tool pilot data including link data.
+
+-   **data_management folder**
 
     -   **aps_reports** - Contains files for cleaning and transforming the APS reports data in preparation for visualization.
 
@@ -30,7 +34,7 @@ This page describes the organization of the files in the r33_dashboards reposito
 
 In general, you won't be able to do much with the files in this repository without the DETECT-RPC data. So, if you haven't already, you will need to [download the DETECT data to your computer](https://github.com/brad-cannell/r33_dashboards/wiki/DETECT%E2%80%90RPC-Data). Below are descriptions for the purposes of each of the files in this repository:
 
-- **data_management folder**
+-   **data_management folder**
 
     -   **aps_reports** 
 
@@ -54,7 +58,7 @@ In general, you won't be able to do much with the files in this repository witho
 
         -   **03_recruiter_scheduling_data_calc.qmd** - Code for preparing the recruitment and scheduling mock dashboard mock data. 
 
-- **r folder**
+-   **r folder**
 
     -   **add_shade_column.R** – This file contains a function that adds a new column called `shade` to a data frame, which is always in the first position. The value of `shade` will alternate between TRUE and FALSE according to the value of the `var` column. It will be used to add a background to the DataTable with every other variable shaded.
 
