@@ -12,7 +12,13 @@ This page describes the organization of the files in the r33_dashboards reposito
 
 -   **data**: This folder contains data files (e.g., CSV, Rds).
 
--   **data_management**: This folder contains code files used to import, clean, and transform the data.
+- **data_management folder**
+
+    -   **aps_reports** - Contains files for cleaning and transforming the APS reports data in preparation for visualization.
+
+    -   **detect_tool_pilot** - Contains files for cleaning and transforming the DETECT tool pilot data in preparation for visualization.
+
+    -   **mock_data** - Contains files for generating and preparing mock data for the clinician, recruitment and scheduling and screening tool mock dashboards.
 
 -   **graphics**: This folder contains the graphics, such as the DETECT logo used in this project.
 
@@ -26,13 +32,13 @@ In general, you won't be able to do much with the files in this repository witho
 
 - **data_management folder**
 
-    -   **aps_reports** - Contains files for cleaning and transforming the APS reports data in preparation for visualization.
+    -   **aps_reports** 
 
         -   **data_01_aps_reports.qmd** - Cleans the APS reports dataset and creates an RDS file containing the cleaned data.
 
         -   **variable_descriptions** - RDS file containing a data frame of the variable names and descriptions.
 
-    -   **detect_tool_pilot** - Contains files for cleaning and transforming the DETECT tool pilot data in preparation for visualization.
+    -   **detect_tool_pilot**
 
         -   **data_01_detect_tool_pilot_test.qmd** - Cleans the DETECT-RPC tool pilot test dataset and creates an RDS file containing the cleaned data.
 
@@ -40,7 +46,7 @@ In general, you won't be able to do much with the files in this repository witho
 
         -   **variable_descriptions** - RDS file containing a data frame of the variable names and descriptions.
 
-    -   **mock_data** - Contains files for generating and preparing mock data for the clinician, recruitment and scheduling and screening tool mock dashboards.
+    -   **mock_data**
 
         -   **01_mock_data_creation.qmd** - Code for generating mock data for the clinician, recruitment and scheduling and screening tool mock dashboards.
         
