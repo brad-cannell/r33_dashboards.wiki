@@ -56,7 +56,7 @@ We are tracking the click data for these links, which can be exported from the [
 
 ### APS reports data
 
-We track APS reporting by our study clinicians through a REDCap survey, and this data can be exported from REDCap.
+We track APS reporting by our study clinicians through a REDCap survey, and this data can be exported from REDCap. The APS data relevant to the pilot study has been downloaded and cleaned. The cleaned data files are 🔴
  
 [Top](#top)
 
