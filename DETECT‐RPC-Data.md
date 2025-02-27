@@ -35,19 +35,12 @@ We are tracking the click data for these links, which can be exported from the [
 
 1. Sign in using your UTHealth credentials.
 2. Near the bottom right of the home page, click on `Click here to view all URLs`
-
 ![image](https://github.com/user-attachments/assets/e7a6b807-9781-497c-a372-fae23485c05d)
-
 3. Enter the link slug (last part of URL, e.g., the slug for the link <https://go.uth.edu/elder_abuse_definitions> is elder_abuse_definitions) into the slug filter box and then click on `View`. 
-
 ![image](https://github.com/user-attachments/assets/3dfd900b-f21a-44b5-89a3-5efcc6a61897)
-
 4. Under *Traffic Report* click on `click here to run a custom report by date range`.
-
 ![image](https://github.com/user-attachments/assets/73969af9-5d36-4ede-b316-ddfaaad8dafd)
-
 5. Enter the appropriate date range, run the report, and click `Excel` to download the data.
-
 ![image](https://github.com/user-attachments/assets/d36dedfa-e7fa-4746-9107-4f40c655518e)
 
 [Top](#top)
