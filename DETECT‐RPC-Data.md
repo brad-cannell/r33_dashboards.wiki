@@ -60,6 +60,23 @@ We track APS reporting by our study clinicians through a REDCap survey, and this
  
 [Top](#top)
 
+# Accessing Data through API
+
+Besides the DETECT tool pilot data which was deleted from REDCap and is stored on SharePoint, all the related data for this repository can be accessed using API. The following are instructions for getting the REDCap and Go UTHealth API tokens.
+
+## REDCap 
+
+1. Log into REDCap and open the relevant project.
+2. On the navigation menu on the left, click on the `API` menu item.
+3. Click on `Request Api token` to obtain a token that is unique to your user ID and the specific project and should not be shared. When the request has been submitted, a "Request pending" note appears next to the `Request Api token` button.
+4. You will receieve an email notification once your token has been granted.
+5. You can copy your token from the area highlighted in the screen shot below and save it on your system using the keyring package in R (instructions for this are in the relevant data management files).
+
+## Go UT Health
+🔴
+
+[Top](#top)
+
 If you are an IRB-approved investigator or research assistant, please contact Brad Cannell (Michael.B.Cannell@uth.tmc.edu) for access to the SharePoint Document Library and Sunil Matthew (Matthew.Mathew@UTSouthwestern.edu) for access to the REDcap projects.
 
 You must securely store the data on your computer. If you aren't sure how to do that, please contact Brad Cannell (Michael.B.Cannell@uth.tmc.edu).
