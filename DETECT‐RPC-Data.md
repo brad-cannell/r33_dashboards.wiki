@@ -12,9 +12,7 @@ The relevant data for this repository include:
 
 ### DETECT-RPC tool data
 
-A 2-week pilot run of the DETECT-RPC tool was conducted from 11/11/2024 to 11/25/2024 using REDcap. As we are currently in the study's planning phase, the actual study data has not yet been collected, but the pilot data can be accessed on Sharepoint.
-
-Changes have been made to the survey instrument since the pilot study was conducted, so the pilot data in the REDcap may not be accurate. 
+A 2-week pilot run of the DETECT-RPC tool was conducted from 11/11/2024 to 11/25/2024 using REDcap. This pilot data can be accessed on Sharepoint. The actual study data can be accessed directly from [REDCap using API](https://github.com/brad-cannell/r33_dashboards/wiki/DETECT%E2%80%90RPC-Data#redcap).
 
 To download the pilot data, complete the following steps after you have cloned the detect_fu_interviews_public repository to your computer.
 
