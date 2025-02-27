@@ -66,9 +66,13 @@ Besides the DETECT tool pilot data which was deleted from REDCap and is stored o
 
 1. Log into REDCap and open the relevant project.
 2. On the navigation menu on the left, click on the `API` menu item.
+![image](https://github.com/user-attachments/assets/1adbf783-ec8b-4344-bab9-9ed5ead967ef)
 3. Click on `Request Api token` to obtain a token that is unique to your user ID and the specific project and should not be shared. When the request has been submitted, a "Request pending" note appears next to the `Request Api token` button.
-4. You will receieve an email notification once your token has been granted.
+![image](https://github.com/user-attachments/assets/18df54e6-1033-40ee-b3d8-a17956e9ce4e)
+4. You will receive an email notification once your token has been granted.
 5. You can copy your token from the area highlighted in the screen shot below and save it on your system using the keyring package in R (instructions for this are in the relevant data management files).
+![image](https://github.com/user-attachments/assets/5d6ab1d4-fc6c-47d7-b80e-8118542182a3)
+
 
 ## Go UT Health
 🔴
