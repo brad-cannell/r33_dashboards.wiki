@@ -12,13 +12,17 @@ This page describes the organization of the files in the r33_dashboards reposito
 
 -   **data**: This folder contains data files (e.g., CSV, Rds).
 
-    -   **aps_reports** - Contains raw and cleaned APS reports data.
+    -   **aps_reports** - Contains cleaned APS reports data.
 
-    -   **detect_tool_pilot** - Contains raw and cleaned DETECT tool pilot data including link data.
+    -   **detect_tool** - Contains cleaned DETECT tool data, including link data.
+
+    -   **detect_tool_pilot** - Contains raw and cleaned DETECT tool pilot data, including link data.
 
 -   **data_management folder**
 
     -   **aps_reports** - Contains files for cleaning and transforming the APS reports data in preparation for visualization.
+
+    -   **detect_tool** - Contains files for cleaning and transforming the DETECT tool data in preparation for visualization.
 
     -   **detect_tool_pilot** - Contains files for cleaning and transforming the DETECT tool pilot data in preparation for visualization.
 
@@ -38,7 +42,15 @@ In general, you won't be able to do much with the files in this repository witho
 
     -   **aps_reports** 
 
-        -   **data_01_aps_reports.qmd** - Cleans the APS reports dataset and creates an RDS file containing the cleaned data.
+        -   **data_01_aps_reports.qmd** - Cleans the APS reports dataset assessed through REDCap API and creates an RDS file containing the cleaned data.
+
+        -   **variable_descriptions** - RDS file containing a data frame of the variable names and descriptions.
+
+    -   **detect_tool**
+
+        -   **data_01_detect_tool.qmd** - Cleans the DETECT-RPC tool dataset assessed through REDCap API and creates an RDS file containing the cleaned data.
+
+        -   **data_02_detect_tool.qmd** - Further transforms the DETECT-RPC tool data in preparation for dashboard visualization.
 
         -   **variable_descriptions** - RDS file containing a data frame of the variable names and descriptions.
 
