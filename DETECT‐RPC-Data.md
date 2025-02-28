@@ -12,15 +12,17 @@ The relevant data for this repository include:
 
 ### DETECT-RPC tool data
 
-A 2-week pilot run of the DETECT-RPC tool was conducted from 11/11/2024 to 11/25/2024 using REDcap. This pilot data can be accessed on Sharepoint. The actual study data can be accessed directly from [REDCap using API](https://github.com/brad-cannell/r33_dashboards/wiki/DETECT%E2%80%90RPC-Data#redcap).
+A 2-week pilot run of the DETECT-RPC tool was conducted from 11/11/2024 to 11/25/2024 using REDcap. This pilot data can be accessed on Sharepoint. 
 
-To download the pilot data, complete the following steps after you have cloned the detect_fu_interviews_public repository to your computer.
+To download the pilot data, complete the following steps after you have cloned the r33_dashboards repository to your computer.
 
 1. There will be a folder at the top level of your local repository called data/. Git and GitHub ignore it. This means that any files -- including data files -- you add to this folder will only exist on your local computer. They will not be synced with the public GitHub repository.
 
 2. Download the entire folder named **detect_tool_pilot** from the UTHealth [SharePoint Document Library folder](https://uthtmc.sharepoint.com/:f:/r/sites/SPHDETECT-RPC/Shared%20Documents/DETECT-RPC%20R61%20R33%202022/Study%20Operations/DETECT-RPC%20Tool%20Development/Pilot%20Test/data?csf=1&web=1&e=BdtNUc). This is the path to access it: **Documents > DETECT-RPC R61 R33 2022 > Study Operations > DETECT-RPC Tool Development > Pilot Test > data > detect_tool_pilot**.
 
 3. Move the **detect_tool_pilot** folder to the data folder you created in your local repository in step 1 above. You'll need to unzip the folder first.
+
+The actual study data can be accessed directly from [REDCap using API](#redcap).
 
 [Top](#top)
 
@@ -47,13 +49,13 @@ We are tracking the click data for these links, which can be exported from the [
 
 ### APS reports data
 
-We track APS reporting by our study clinicians through a REDCap survey, and this data can be exported from REDCap. The APS data relevant to the pilot study has been downloaded and cleaned. The cleaned data files are 🔴
+We track APS reporting by our study clinicians through a REDCap survey, and this data can be accessed through the [REDCap API](#redcap).
  
 [Top](#top)
 
 # Accessing Data through API
 
-Besides the DETECT tool pilot data which was deleted from REDCap and is stored on SharePoint, all the related data for this repository can be accessed using API. The following are instructions for getting the REDCap and Go UTHealth API tokens.
+Besides the DETECT tool pilot data deleted from REDCap and stored on SharePoint, all the related data for this repository can be accessed using API. The following are instructions for getting the REDCap and Go UTHealth API tokens.
 
 ## REDCap 
 
