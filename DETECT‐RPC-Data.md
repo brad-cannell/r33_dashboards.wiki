@@ -63,6 +63,7 @@ Besides the DETECT tool pilot data deleted from REDCap and stored on SharePoint,
 2. On the navigation menu on the left, click on the `API` menu item.
 
 ![image](https://github.com/user-attachments/assets/cc19dd2c-9fbf-487f-af22-9e0d9ddb5852)
+
 3. Click on `Request Api token` to obtain a token that is unique to your user ID and the specific project and should not be shared. When the request has been submitted, a "Request pending" note appears next to the `Request Api token` button.
 ![image](https://github.com/user-attachments/assets/18df54e6-1033-40ee-b3d8-a17956e9ce4e)
 4. You will receive an email notification once your token has been granted.
