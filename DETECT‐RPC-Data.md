@@ -33,17 +33,7 @@ Two kinds of clickable links were provided to clinicians within the DETECT-RPC t
 1.  Four state-specific elder abuse reporting guidance links (one each for TX, MD, CA, AL). [List of links](https://uthtmc.sharepoint.com/:w:/r/sites/SPHDETECT-RPC/Shared%20Documents/DETECT-RPC%20R61%20R33%202022/Study%20Operations/DETECT-RPC%20Tool%20Development/Reporting%20guidance/UTHealth%20Links/Links.docx?d=w717505dd07db490ca70554546a5e2180&csf=1&web=1&e=XnG9RP)
 2. One link that provides an explanation of the different elder mistreatment types. [Link](https://go.uth.edu/elder_abuse_definitions)
 
-We are tracking the click data for these links, which can be exported from the [GO UTHealth site](https://apps.uth.edu/go/pages/welcome.xhtml) using the following instructions:
-
-1. Sign in using your UTHealth credentials.
-2. Near the bottom right of the home page, click on `Click here to view all URLs`
-![image](https://github.com/user-attachments/assets/e7a6b807-9781-497c-a372-fae23485c05d)
-3. Enter the link slug (last part of URL, e.g., the slug for the link <https://go.uth.edu/elder_abuse_definitions> is elder_abuse_definitions) into the slug filter box and then click on `View`. 
-![image](https://github.com/user-attachments/assets/3dfd900b-f21a-44b5-89a3-5efcc6a61897)
-4. Under *Traffic Report* click on `click here to run a custom report by date range`.
-![image](https://github.com/user-attachments/assets/73969af9-5d36-4ede-b316-ddfaaad8dafd)
-5. Enter the appropriate date range, run the report, and click `Excel` to download the data.
-![image](https://github.com/user-attachments/assets/d36dedfa-e7fa-4746-9107-4f40c655518e)
+We are tracking the click data for these links, which can be exported directly from [the GO UTHealth site using API](#go-ut-health):
 
 [Top](#top)
 
@@ -67,12 +57,21 @@ Besides the DETECT tool pilot data deleted from REDCap and stored on SharePoint,
 3. Click on `Request Api token` to obtain a token that is unique to your user ID and the specific project and should not be shared. When the request has been submitted, a "Request pending" note appears next to the `Request Api token` button.
   ![image](https://github.com/user-attachments/assets/18df54e6-1033-40ee-b3d8-a17956e9ce4e)
 4. You will receive an email notification once your token has been granted.
-5. You can copy your token from the area highlighted in the screen shot below and save it on your system using the keyring package in R (instructions for this are in the relevant data management files).
+5. You can copy your token from the area highlighted in the screenshot below and save it on your system using the keyring package in R (instructions for this are in the relevant data management files).
   ![image](https://github.com/user-attachments/assets/448cf8ff-baa1-4c8d-9f0c-12707b89f049)
 
 
 ## Go UT Health
-🔴
+The API bearer tokens for GO UTHealth REST API are not specific to the user log-ins or the link data being accessed. People on the same team can use the same bearer tokens. An application name and bearer token have been saved in a [file on SharePoint](https://uthtmc.sharepoint.com/:w:/r/sites/SPHDETECT-RPC/Shared%20Documents/DETECT-RPC%20R61%20R33%202022/Study%20Operations/DETECT%20Tool%20Links%20Go%20UTHealth%20API%20Token%20Credentials.docx?d=w3a6c07e610384bc4bee9dfe1f2f29dde&csf=1&web=1&e=9vk97F). Here is the file path: Documents > DETECT-RPC R61 R33 2022 > Study Operations > DETECT Tool Links Go UTHealth API Token Credentials.docx. But if a new token needs to be generated, the following steps can be followed:
+
+1. Sign in using your UTHealth credentials.
+2. On the navigation menu, select `Developer tools` > `REST API Tools`.
+![image](https://github.com/user-attachments/assets/5560771a-26f8-4c70-99ed-b0cdafb293c7)
+3. Create a client application name and click on `Request A Bearer Token`. 
+![image](https://github.com/user-attachments/assets/6afc6d95-6b1f-47c4-9d28-1224f63ad16f)
+4. The token will be generated automatically in a callout message from where it can be copied.
+![image](https://github.com/user-attachments/assets/10ad28aa-d765-43bd-a465-e691be312f5a)
+
 
 [Top](#top)
 
@@ -81,3 +80,4 @@ If you are an IRB-approved investigator or research assistant, please contact Br
 You must securely store the data on your computer. If you aren't sure how to do that, please contact Brad Cannell (Michael.B.Cannell@uth.tmc.edu).
 
 [Top](#top)
+
