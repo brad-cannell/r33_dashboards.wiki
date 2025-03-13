@@ -64,7 +64,7 @@ Besides the DETECT tool pilot data deleted from REDCap and stored on SharePoint,
 ## Go UT Health
 The API bearer tokens for GO UTHealth REST API are not specific to the user log-ins or the link data being accessed. People on the same team can use the same bearer tokens. An application name and bearer token have been saved in a [file on SharePoint](https://uthtmc.sharepoint.com/:w:/r/sites/SPHDETECT-RPC/Shared%20Documents/DETECT-RPC%20R61%20R33%202022/Study%20Operations/DETECT%20Tool%20Links%20Go%20UTHealth%20API%20Token%20Credentials.docx?d=w3a6c07e610384bc4bee9dfe1f2f29dde&csf=1&web=1&e=9vk97F). Here is the file path: **Documents > DETECT-RPC R61 R33 2022 > Study Operations >** DETECT Tool Links Go UTHealth API Token Credentials.docx. But if a new token needs to be generated, the following steps can be followed:
 
-1. Sign in using your UTHealth credentials.
+1. Go to https://go.uth.edu/ and sign in using your UTHealth credentials.
 2. On the navigation menu, select `Developer tools` > `REST API Tools`.
 ![image](https://github.com/user-attachments/assets/5560771a-26f8-4c70-99ed-b0cdafb293c7)
 3. Create a client application name and click on `Request A Bearer Token`. 
